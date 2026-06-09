@@ -1,0 +1,211 @@
+.overskrift1 {
+  text-align: center;
+  margin: 60px;
+  margin-bottom: 90px;
+}
+
+.billedetema {
+  display: block;
+  margin: 0 auto;
+}
+
+.mere {
+  color: #761314;
+  background-color: #f7afc2;
+  border-color: #761314;
+  padding: 20px;
+  border-radius: 70px;
+  display: block;
+  margin: 50px auto 50px auto;
+  font-size: 15px;
+}
+
+.mere:hover {
+  background-color: #fcd5df;
+  color: #761314;
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: 0.2s ease;
+}
+.site {
+  border-radius: 30px;
+  margin: 20px;
+  padding: 10px;
+  text-align: center;
+}
+
+p {
+  color: #761314;
+  line-height: 25px;
+}
+
+.luk {
+  color: #761314;
+  background-color: #f7afc2;
+  border-color: #761314;
+  padding: 10px;
+  border-radius: 50px;
+  display: block;
+  margin: 0 auto;
+  font-size: 15px;
+}
+
+.luk:hover {
+  background-color: #fcd5df;
+  color: #761314;
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: 0.2s ease;
+}
+
+.header1 {
+  position: sticky;
+  top: 0;
+  padding: 10px;
+  z-index: 1000;
+  background-color: #efd4b4;
+  box-shadow: 0px 4px 6px #ae8d64;
+  margin-top: 30px;
+}
+
+h2 {
+  text-align: center;
+}
+
+/*********** animation **********/
+.newscard2,
+.newscard3,
+.newscard4,
+.newscard5 {
+  background-color: #430001;
+  padding: 20px;
+  margin: 40px;
+  box-shadow: 0 8px 24px #580707;
+  border-radius: 20px;
+  width: 500px;
+  justify-self: center;
+  /*transform: translateX(0);
+  opacity: 0;*/
+  animation-duration: 1s;
+  animation-fill-mode: both;
+  animation-timeline: view();
+  animation-range: entry 10% cover 30%;
+}
+
+.newscard2,
+.newscard4 {
+  animation-name: slideInLeft;
+}
+
+.newscard3,
+.newscard5 {
+  animation-name: slideInRight;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(150px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+/*********** popover **********/
+[popover] {
+  padding: 1rem;
+  max-height: 90vh;
+  max-width: none;
+  width: 60ch;
+  justify-self: center;
+  margin-top: 60px;
+  background-color: #fff7e8;
+  border-radius: 20px;
+  margin: 30px;
+}
+
+[popover] button {
+  position: sticky;
+  top: 0;
+  justify-self: end;
+}
+
+:popover-open {
+  display: center;
+}
+
+::backdrop {
+  backdrop-filter: blur(10px);
+}
+
+[popover] {
+  opacity: 0;
+  rotate: 360deg;
+  transition: 0.5s allow-discrete;
+}
+
+:popover-open {
+  opacity: 1;
+  rotate: none;
+
+  @starting-style {
+    opacity: 0;
+    rotate: -360deg;
+  }
+}
+
+/*********** popover i desktop **********/
+@media (min-width: 1000px) {
+  [popover] {
+    padding: 1rem;
+    max-height: 90vh;
+    max-width: none;
+    width: 100ch;
+    justify-self: center;
+    margin-top: 60px;
+    background-color: #fff7e8;
+    border-radius: 20px;
+    margin: 30px;
+  }
+  [popover] button {
+    position: sticky;
+    top: 0;
+    justify-self: end;
+  }
+
+  :popover-open {
+    display: center;
+  }
+
+  ::backdrop {
+    backdrop-filter: blur(10px);
+  }
+
+  [popover] {
+    opacity: 0;
+    rotate: 360deg;
+    transition: 0.5s allow-discrete;
+  }
+
+  :popover-open {
+    opacity: 1;
+    rotate: none;
+
+    @starting-style {
+      opacity: 0;
+      rotate: -360deg;
+    }
+  }
+}

@@ -1,0 +1,327 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  background-color: #fff7e8;
+}
+
+body {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/************************ MOBIL ***************************/
+/************************ billeder ***************************/
+.billedetema {
+  display: block;
+  margin: 0 auto;
+}
+
+.logo {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.lejel {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+/************************* footeren **********************/
+footer {
+  margin-top: 6rem;
+  padding: 5px;
+  padding-bottom: 5px;
+  line-height: 10px;
+  background-color: #efd4b4;
+}
+
+.fod {
+  margin-top: 50px;
+}
+.højre {
+  text-align: right;
+}
+
+img {
+  padding: 20px;
+}
+
+.venstre {
+  justify-content: flex-end;
+}
+/************************* forsiden *********************/
+.multi {
+  margin-bottom: 40px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: flex-end;
+  z-index: 1000;
+  background-color: #efd4b4;
+  box-shadow: 0px 4px 6px #ae8d64;
+  padding: 25px;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:first-child {
+  margin-right: auto;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #761314;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #ff4677;
+}
+
+.atag a {
+  display: block;
+  padding: 10px;
+  color: #761314;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: center;
+  margin: 50px;
+}
+
+.atag a:hover {
+  color: #ff4677;
+}
+.pink {
+  background-color: #faedd5;
+  padding-block: 10px;
+  text-align: center;
+  margin-bottom: 50px;
+  width: 100%;
+  overflow: hidden;
+}
+/************************* animationer *********************/
+
+body {
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.multi {
+  white-space: nowrap;
+  display: inline-block;
+  animation: flytTekst 10s linear infinite;
+}
+
+@keyframes flytTekst {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.scroll {
+  text-align: center;
+  font-size: 3rem;
+  color: #761314;
+  animation: pil 1s ease-in-out infinite alternate;
+}
+
+@keyframes pil {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(10px);
+  }
+}
+
+/************************* flex *********************/
+/********* flex giver bedre mening end grid fordi det her bruges til vandret scrolling********/
+.flex {
+  margin-bottom: 80px;
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.flex > div {
+  flex: 0 0 80%;
+  scroll-snap-align: center;
+}
+
+/****************************** DESKTOP ***************************/
+/********* Jeg har sat næsten samme kode ind som til mobil for at det gav mig et bedre overblik ***********/
+@media (min-width: 1000px) {
+  /****************** billeder *********************/
+  .billedetema {
+    display: block;
+    margin: 0 auto;
+  }
+
+  .logo {
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .lejel {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    padding-right: 70px;
+  }
+  /****************** footeren *********************/
+  footer {
+    margin-top: 6rem;
+    padding: 5px;
+    padding-bottom: 5px;
+    line-height: 10px;
+  }
+
+  .fod {
+    margin-top: 50px;
+  }
+  .højre {
+    text-align: right;
+  }
+
+  /****************** forsiden *********************/
+  .multi {
+    margin-bottom: 40px;
+  }
+
+  .header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: flex-end;
+    z-index: 1000;
+    background-color: #efd4b4;
+    box-shadow: 0px 4px 6px #ae8d64;
+    padding: 25px;
+  }
+  .menu {
+    display: flex;
+    list-style: none;
+    margin-right: 80px;
+  }
+
+  .menu li {
+    margin-right: 20px;
+  }
+
+  .menu li:last-child {
+    margin-right: 0;
+  }
+
+  .menu a {
+    display: block;
+    padding: 10px;
+    color: #761314;
+    text-decoration: none;
+  }
+
+  .menu a:hover {
+    color: #ff4677;
+  }
+
+  .atag a {
+    display: block;
+    padding: 10px;
+    color: #761314;
+    text-decoration: none;
+    transition: color 0.3s;
+    text-align: center;
+    margin: 50px;
+  }
+
+  .atag a:hover {
+    color: #ff4677;
+  }
+  .pink {
+    background-color: #faedd5;
+    padding-block: 10px;
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  /****************** animationer *********************/
+
+  body {
+    animation: fadeIn 1s ease;
+  }
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .multi {
+    white-space: nowrap;
+    position: relative;
+    animation: flytTekst 10s linear infinite;
+  }
+
+  @keyframes flytTekst {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
+
+  .scroll {
+    text-align: center;
+    font-size: 3rem;
+    color: #761314;
+    animation: pil 1s ease-in-out infinite alternate;
+  }
+
+  @keyframes pil {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(10px);
+    }
+  }
+}

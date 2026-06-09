@@ -1,0 +1,127 @@
+.istok-web-regular {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.istok-web-bold {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.inconsolata {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "width" 100;
+}
+
+h1 {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #761314;
+  padding: 10px;
+}
+h2 {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #faedd5;
+  padding: 10px;
+}
+
+h3 {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "width" 100;
+  color: #761314;
+  font-size: 15px;
+  padding: 10px;
+}
+
+h4 {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #ff4677;
+  padding: 10px;
+}
+
+.menu {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #761314;
+}
+.instagram {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ff4677;
+}
+
+.mail {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ff4677;
+}
+
+.tema {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "width" 100;
+  color: #faedd5;
+  padding: 10px;
+}
+
+.indenfor {
+  font-family: "Istok Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #761314;
+  font-size: 20px;
+}
+
+.popoverskrift {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "width" 100;
+  color: #761314;
+  font-size: 20px;
+  padding: 20px;
+}
+
+.popoverskrift1 {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "width" 100;
+  color: #761314;
+  font-size: 40px;
+}
+.popoverskrift2 {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings: "width" 100;
+  color: #761314;
+  font-size: 30px;
+  padding: 20px;
+}
+a {
+  color: #761314;
+  padding: 10px;
+  font-optical-sizing: auto;
+}

@@ -1,0 +1,169 @@
+.mereommig {
+  text-align: center;
+  padding: 40px;
+}
+
+.computer {
+  display: block;
+  margin: 0 auto;
+  width: 60%;
+  padding-top: 80px;
+}
+.fotoafmig {
+  display: block;
+  margin: 0 auto;
+  width: 60%;
+}
+
+.emmaerfaring {
+  display: block;
+  margin: 0 auto;
+  max-width: 80%;
+  padding: 50px;
+  padding-top: 80px;
+}
+
+.header1 {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #efd4b4;
+  box-shadow: 0px 4px 6px #ae8d64;
+  margin-top: 30px;
+  padding: 10px;
+}
+
+.intra {
+  text-align: left;
+}
+
+.mineinteresser {
+  text-align: center;
+  background-color: #faedd5;
+  padding: 40px;
+  margin-top: 40px;
+  line-height: 25px;
+}
+
+.kommentar {
+  line-height: 25px;
+  padding: 50px;
+}
+.svg {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.kompetencer {
+  margin: 30px;
+  list-style: circle;
+  line-height: 30px;
+}
+
+.sedether {
+  color: #761314;
+  background-color: #f7afc2;
+  border-color: #761314;
+  padding: 10px;
+  border-radius: 70px;
+  display: block;
+  margin: 0 auto;
+}
+.sedether:hover {
+  background-color: #fcd5df;
+  color: #761314;
+  cursor: pointer;
+  transform: scale(1.05);
+  transition: 0.2s ease;
+}
+
+.sedether {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.kompetencer li {
+  opacity: 0;
+  transform: translateX(-40px);
+}
+
+.reveal.active li {
+  animation: slideInLeft 0.8s ease forwards;
+}
+
+.reveal.active li:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.reveal.active li:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.reveal.active li:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.reveal.active li:nth-child(4) {
+  animation-delay: 0.8s;
+}
+.reveal.active li:nth-child(5) {
+  animation-delay: 1s;
+}
+.reveal.active li:nth-child(6) {
+  animation-delay: 1.2s;
+}
+.reveal.active li:nth-child(7) {
+  animation-delay: 1.4s;
+}
+.reveal.active li:nth-child(8) {
+  animation-delay: 1.6s;
+}
+.reveal.active li:nth-child(9) {
+  animation-delay: 1.8s;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (min-width: 1000px) {
+  .kommentar {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 70px;
+  }
+  .grid1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+    margin: 30px;
+    padding: 20px;
+  }
+
+  .computer {
+    width: 80%;
+    margin-left: 80px;
+    padding-top: 0;
+  }
+
+  .fotoafmig {
+    display: block;
+    margin: 0 auto;
+    width: 40%;
+  }
+}
